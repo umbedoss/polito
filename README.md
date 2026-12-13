@@ -80,7 +80,5 @@ This repository is the official hub for releases, bug reports, and community fee
 **PoliTo** is an independent, unofficial macOS client created by **Umberto Dossena ([@umbedoss](https://linktr.ee/umbedoss))** and is not affiliated with or endorsed by Politecnico di Torino.
 
 ```text
-Copyright (c) 2026 Umberto Dossena (@umbedoss). All Rights Reserved.
-Proprietary software. Redistribution, modification, reverse engineering, or creation
-of derivative works without explicit written permission from the author is prohibited.
+Look at repo's LICENCE for more info about project's licencing
 ```
