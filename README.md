@@ -58,8 +58,8 @@
 
 ## Installation
 
-1. Download the latest `.iso` image from the **[Latest Release](https://github.com/umbedoss/polito/releases/latest)**.
-2. Open the `.iso` file and drag **PoliTo.app** into your **Applications** folder.
+1. Download the latest `.pkg` image from the **[Latest Release](https://github.com/umbedoss/polito/releases/latest)**.
+2. Open the `.pkg` file and drag **PoliTo.app** into your **Applications** folder.
 3. Launch **PoliTo** and sign in with your Politecnico di Torino credentials.
 
 > **First Launch on macOS:** If macOS displays an unidentified developer prompt, right-click **PoliTo.app** → **Open**, or allow it in **System Settings → Privacy & Security**.
